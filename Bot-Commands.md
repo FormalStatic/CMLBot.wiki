@@ -56,7 +56,7 @@ The method the code uses:
 Add an event to the schedule!
 
 - **event_name**: Name of the event. (Same name can't be used twice!)
-- **event_time**: Time of the event, however, it's very strict on this. If you're confused use /schedule_help!
+- **event_time**: Time of the event, however, it's very strict on this. If you're confused use [/schedule_help](https://github.com/FormalStatic/CMLBot/wiki/Bot-Commands#schedule_help)!
 - **time_zone**: Timezone of the event. I recommend adding the more common time zones. (**NOTE**: Only UTC works! Nothing after, for example this does not work: UTC-7) 
 - **channel**: The channel you want the announcement in
 
