@@ -74,4 +74,36 @@ Just a simple display of the upcoming events
 
 `/events`
 
+***
 
+# Remove_event
+
+If you mess something up, or an event got cancelled, you can remove the event. The command will automatically grab all events and show you which ones you can delete.
+
+`/remove_event event: snipers only`
+
+**Must have manage channel permissions!**
+
+***
+
+# Elo_set
+
+This sets the elo of a player. Can be used if a player's elo has been lost or accidentally deleted.
+
+`/elo_set user:@formalstatic elo:1500`
+
+**Must have manage roles permissions!**
+
+***
+
+# Elo
+
+Just a simple command to check elo!
+
+If the user is left empty it will return the command user.
+
+`/elo`
+
+***
+
+*Logs are being sent to a secondary server to prevent misuse of the bot*
