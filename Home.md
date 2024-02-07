@@ -1,3 +1,5 @@
 ## Welcome to the CMLBot wiki!
 
-Here's the list of commands with a somewhat decent explanation!
+Go to [Bot-Commands](https://github.com/FormalStatic/CMLBot/wiki/Bot-Commands) for options!
+
+Bot created by FormalStatic 📺
