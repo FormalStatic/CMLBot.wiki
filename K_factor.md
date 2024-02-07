@@ -1,0 +1,1 @@
+Changes the intensity of the elo gain/loss.
